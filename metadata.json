@@ -1,0 +1,8 @@
+
+{
+  "name": "Mohamed Edge Store",
+  "description": "Premium E-commerce platform for Realme Custom Themes, Wallpapers, and Widgets.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
